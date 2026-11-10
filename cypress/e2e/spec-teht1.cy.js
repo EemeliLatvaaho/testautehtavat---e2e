@@ -12,13 +12,6 @@ describe('Tehtävä 1', () => {
 
     cy.get('#searchInput').type('Jamk')
 
-    cy 
-
-  
-
-
-
-    
 
   });
 });
